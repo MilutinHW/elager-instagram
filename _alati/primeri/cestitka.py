@@ -37,7 +37,7 @@ mail = doc(W, H, f'''
 <div style="position:absolute;left:60px;top:346px;font-weight:900;font-size:190px;line-height:1;color:#F0B429;text-shadow:0 8px 30px rgba(240,180,41,0.35)">2027.</div>
 <div style="position:absolute;left:66px;top:566px;font-weight:600;font-size:34px;color:#FFFFFF">Hvala na saradnji u 2026!</div>
 <div style="position:absolute;left:66px;top:616px;font-weight:700;font-size:26px;color:#D5413A">www.e-lager.rs</div>
-<img src="{A}/maskota.png" style="position:absolute;left:640px;top:96px;width:560px;height:568px;object-fit:contain;filter:drop-shadow(0 20px 30px rgba(0,0,0,0.45))">
+<img src="{A}/maskota_deda.png" style="position:absolute;left:575px;top:-6px;width:640px;height:640px;object-fit:contain;filter:drop-shadow(0 20px 30px rgba(0,0,0,0.45))">
 ''')
 
 # Instagram 1080 x 1350
@@ -50,8 +50,8 @@ ig = doc(W2, H2, f'''
 <div style="position:absolute;left:64px;top:210px;font-weight:700;font-size:52px;color:#AEB4BA;letter-spacing:3px">SREĆNA</div>
 <div style="position:absolute;left:58px;top:256px;font-weight:900;font-size:190px;line-height:1">NOVA</div>
 <div style="position:absolute;left:58px;top:430px;font-weight:900;font-size:240px;line-height:1;color:#F0B429;text-shadow:0 10px 40px rgba(240,180,41,0.35)">2027.</div>
-<div style="position:absolute;left:66px;top:740px;width:460px;font-weight:700;font-size:40px;line-height:1.25">Hvala svim kupcima na poverenju u 2026!</div>
-<div style="position:absolute;left:66px;top:900px;width:430px;font-weight:600;font-size:30px;line-height:1.3;color:#AEB4BA">Zdravu i uspešnu godinu – i mašine koje rade bez zastoja.</div>
-<img src="{A}/maskota.png" style="position:absolute;left:560px;top:700px;width:520px;height:527px;object-fit:contain;filter:drop-shadow(0 20px 30px rgba(0,0,0,0.45))">
+<div style="position:absolute;left:66px;top:740px;width:420px;font-weight:700;font-size:40px;line-height:1.25">Hvala svim kupcima na poverenju u 2026!</div>
+<div style="position:absolute;left:66px;top:900px;width:390px;font-weight:600;font-size:30px;line-height:1.3;color:#AEB4BA">Zdravu i uspešnu godinu – i mašine koje rade bez zastoja.</div>
+<img src="{A}/maskota_deda.png" style="position:absolute;left:452px;top:600px;width:640px;height:640px;object-fit:contain;filter:drop-shadow(0 20px 30px rgba(0,0,0,0.45))">
 <div style="position:absolute;left:0;right:0;bottom:0;height:110px;background:#161616;border-top:3px solid {RED};display:flex;align-items:center;justify-content:space-between;padding:0 64px;box-sizing:border-box"><div style="font-weight:700;font-size:26px;color:#9AA0A6">HANDLER WEST</div><div style="font-weight:700;font-size:30px">www.e-lager.rs</div></div>
 ''')
