@@ -45,7 +45,7 @@ def doc(w, h, body):
 # Email zaglavlje 1200 x 720
 W, H = 1200, 720
 mail = doc(W, H, f'''
-{snow(W, H, 90, seed=3)}{ball(700, 40, 30, '#D5413A', '#FF8A80', 1)}{ball(800, 95, 40, '#F0B429', '#FFE7A3', 2)}{ball(905, 30, 26, '#2F6FD6', '#9CC3FF', 3)}{ball(1010, 8, 24, '#D5413A', '#FF8A80', 4)}{ball(1120, 20, 28, '#F0B429', '#FFE7A3', 5)}{sparkle(560, 150, 34)}{sparkle(1140, 300, 26, 0.7)}{sparkle(470, 520, 22, 0.6)}{sparkle(590, 60, 18, 0.6)}
+{snow(W, H, 90, seed=3)}{ball(560, 30, 26, '#F0B429', '#FFE7A3', 1)}{ball(650, 10, 20, '#2F6FD6', '#9CC3FF', 2)}{ball(1090, 40, 30, '#F0B429', '#FFE7A3', 3)}{ball(1160, 5, 20, '#2F6FD6', '#9CC3FF', 5)}{sparkle(600, 190, 30)}{sparkle(1140, 300, 26, 0.7)}{sparkle(470, 520, 22, 0.6)}{sparkle(590, 60, 18, 0.6)}
 <div style="position:absolute;left:52px;top:34px;background:#FFFFFF;border-radius:14px;padding:12px 18px"><img src="{A}/logo.png" style="display:block;width:340px;height:58px;object-fit:contain"></div>
 <div style="position:absolute;left:64px;top:134px;width:120px;height:6px;background:{RED}"></div>
 <div style="position:absolute;left:64px;top:170px;font-weight:700;font-size:40px;color:#AEB4BA;letter-spacing:2px">SREĆNA</div>
@@ -53,20 +53,20 @@ mail = doc(W, H, f'''
 <div style="position:absolute;left:60px;top:346px;font-weight:900;font-size:190px;line-height:1;color:#F0B429;text-shadow:0 8px 30px rgba(240,180,41,0.35)">2027.</div>
 <div style="position:absolute;left:66px;top:566px;font-weight:600;font-size:34px;color:#FFFFFF">Hvala na saradnji u 2026!</div>
 <div style="position:absolute;left:66px;top:616px;font-weight:700;font-size:26px;color:#D5413A">www.e-lager.rs</div>
-<img src="{A}/maskota.png" style="position:absolute;left:640px;top:110px;width:540px;height:548px;object-fit:contain;filter:drop-shadow(0 20px 30px rgba(0,0,0,0.45))">
+<img src="{A}/maskota_deda.png" style="position:absolute;left:590px;top:100px;width:610px;height:610px;object-fit:contain;filter:drop-shadow(0 20px 30px rgba(0,0,0,0.45))">
 ''')
 
 # Instagram 1080 x 1350
 W2, H2 = 1080, 1350
 ig = doc(W2, H2, f'''
-{snow(W2, H2, 120, seed=11)}{ball(640, 30, 30, '#2F6FD6', '#9CC3FF', 1)}{ball(760, 120, 44, '#D5413A', '#FF8A80', 2)}{ball(880, 50, 32, '#F0B429', '#FFE7A3', 3)}{ball(990, 160, 40, '#D5413A', '#FF8A80', 4)}{ball(1050, 20, 24, '#F0B429', '#FFE7A3', 5)}{sparkle(720, 420, 34)}{sparkle(980, 470, 26, 0.7)}{sparkle(600, 250, 20, 0.6)}{sparkle(470, 1100, 24, 0.6)}
+{snow(W2, H2, 120, seed=11)}{ball(640, 30, 30, '#2F6FD6', '#9CC3FF', 1)}{ball(760, 120, 44, '#F0B429', '#FFE7A3', 2)}{ball(880, 50, 32, '#2F6FD6', '#9CC3FF', 3)}{ball(990, 160, 40, '#F0B429', '#FFE7A3', 4)}{ball(1050, 20, 24, '#F0B429', '#FFE7A3', 5)}{sparkle(720, 420, 34)}{sparkle(980, 470, 26, 0.7)}{sparkle(600, 250, 20, 0.6)}{sparkle(470, 1100, 24, 0.6)}
 <div style="position:absolute;left:52px;top:40px;background:#FFFFFF;border-radius:16px;padding:14px 22px"><img src="{A}/logo.png" style="display:block;width:400px;height:69px;object-fit:contain"></div>
 <div style="position:absolute;left:64px;top:160px;width:120px;height:6px;background:{RED}"></div>
 <div style="position:absolute;left:64px;top:210px;font-weight:700;font-size:52px;color:#AEB4BA;letter-spacing:3px">SREĆNA</div>
 <div style="position:absolute;left:58px;top:256px;font-weight:900;font-size:190px;line-height:1">NOVA</div>
 <div style="position:absolute;left:58px;top:430px;font-weight:900;font-size:240px;line-height:1;color:#F0B429;text-shadow:0 10px 40px rgba(240,180,41,0.35)">2027.</div>
-<div style="position:absolute;left:66px;top:740px;width:420px;font-weight:700;font-size:40px;line-height:1.25">Hvala svim kupcima na poverenju u 2026!</div>
-<div style="position:absolute;left:66px;top:900px;width:390px;font-weight:600;font-size:30px;line-height:1.3;color:#AEB4BA">Zdravu i uspešnu godinu – i mašine koje rade bez zastoja.</div>
-<img src="{A}/maskota.png" style="position:absolute;left:540px;top:700px;width:520px;height:527px;object-fit:contain;filter:drop-shadow(0 20px 30px rgba(0,0,0,0.45))">
+<div style="position:absolute;left:66px;top:720px;width:360px;font-weight:700;font-size:38px;line-height:1.25">Hvala svim kupcima na poverenju u 2026!</div>
+<div style="position:absolute;left:66px;top:930px;width:330px;font-weight:600;font-size:28px;line-height:1.3;color:#AEB4BA">Zdravu i uspešnu godinu – i mašine koje rade bez zastoja.</div>
+<img src="{A}/maskota_deda.png" style="position:absolute;left:400px;top:560px;width:690px;height:690px;object-fit:contain;filter:drop-shadow(0 20px 30px rgba(0,0,0,0.45))">
 <div style="position:absolute;left:0;right:0;bottom:0;height:110px;background:#161616;border-top:3px solid {RED};display:flex;align-items:center;justify-content:space-between;padding:0 64px;box-sizing:border-box"><div style="font-weight:700;font-size:26px;color:#9AA0A6">HANDLER WEST</div><div style="font-weight:700;font-size:30px">www.e-lager.rs</div></div>
 ''')
