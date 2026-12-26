@@ -10,7 +10,7 @@ s1 = page(f'''
 <div style="font-weight:900;font-size:112px;line-height:1.05;color:#F0B429">5 RAZLOGA</div>
 <div style="font-weight:600;font-size:36px;color:#FFFFFF">i kako da ih izbegneš</div>
 """, extra="padding:0 0 0 52px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center")}
-{mascot_big()}
+<img src="{A}/maskota_misli.png" style="position:absolute;left:470px;top:560px;width:620px;height:620px;object-fit:contain">
 <div style="position:absolute;left:64px;top:618px;font-weight:900;font-size:92px;line-height:0.95;text-transform:uppercase">Zašto<br>ležaj<br><span style="color:{RED}">otkaže?</span></div>
 <div style="position:absolute;left:64px;top:910px;width:120px;height:6px;background:{RED}"></div>
 <div style="position:absolute;left:64px;top:932px;width:410px;font-weight:600;font-size:29px;line-height:1.3;color:#4A4F54">Većina otkaza ne dolazi od starosti, nego od greške koja se mogla izbeći.</div>
@@ -23,7 +23,7 @@ s2 = page(f'''
 <div style="font-weight:600;font-size:30px;color:#AEB4BA">Ležaj ne otkaže sam od sebe.</div>
 <div style="font-weight:900;font-size:54px;line-height:1.1;color:#FFFFFF">Najčešće ga <span style="color:#FF6B63">ubije greška.</span></div>
 """, width=760, height=220, top=268, extra="padding:0 0 0 44px;display:flex;flex-direction:column;justify-content:center")}
-{mascot_small(top=300)}
+<img src="{A}/maskota.png" style="position:absolute;left:812px;top:300px;width:240px;height:243px;object-fit:contain">
 <div style="position:absolute;left:64px;right:64px;top:540px;display:flex;flex-direction:column;gap:16px">
 {item("1", "#D5413A", "#FFFFFF", "Loše podmazivanje", "Premalo, previše, pogrešna ili stara mast")}
 {item("2", "#E0A100", "#1E2021", "Prljavština i voda", "Prašina, opiljci i vlaga kroz oštećenu zaptivku")}
@@ -64,7 +64,7 @@ s4 = page(f'''
 <div style="font-weight:600;font-size:40px;color:#AEB4BA">Treba ti novi ležaj? Nađi ga na:</div>
 <div style="font-weight:900;font-size:128px;line-height:1.05;color:#D5413A">e-lager.rs</div>
 """, extra="padding:0 0 0 52px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center")}
-{mascot_big()}
+<img src="{A}/maskota_kljuc.png" style="position:absolute;left:470px;top:560px;width:620px;height:620px;object-fit:contain">
 <div style="position:absolute;left:64px;top:618px;font-weight:900;font-size:92px;line-height:0.95;text-transform:uppercase">Ne znaš<br><span style="color:{RED}">oznaku?</span></div>
 <div style="position:absolute;left:64px;top:806px;width:120px;height:6px;background:{RED}"></div>
 <div style="position:absolute;left:64px;top:830px;width:390px;font-weight:700;font-size:34px;line-height:1.25">Pošalji sliku ležaja – mi ga nađemo.</div>
